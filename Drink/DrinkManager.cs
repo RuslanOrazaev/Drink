@@ -194,12 +194,13 @@ namespace Drink
                 return;
             }
             var drink = _drinks[num - 1];
-
+            //
             Console.Write("Введите: ингредиент / действие / закончить: ");
             var type = Console.ReadLine()?.ToLower().Trim() ?? "";
 
             if (type == "ингредиент")
             {
+
                 Console.Write("Введите ингредиент (вода/молоко/сироп/лед/кофейные зерна): ");
                 var name = Console.ReadLine()?.ToLower().Trim() ?? "";
 
