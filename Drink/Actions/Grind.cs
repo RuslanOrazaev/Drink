@@ -9,8 +9,10 @@ namespace Drink.Action
 {
     public class Grind : DrinkAction
     {
-        
-        public Grind(string id, string name) : base(id, name) { }
-
+        public override void Execute()
+        {
+            Console.WriteLine("Молем");
+            base.Execute();
+        }
     }
 }

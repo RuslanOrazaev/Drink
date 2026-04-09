@@ -9,5 +9,10 @@ namespace Drink.Action
 {
     public class Mix : DrinkAction
     {
+        public override void Execute()
+        {
+            Console.WriteLine("Смешиваем");
+            base.Execute();
+        }
     }
 }

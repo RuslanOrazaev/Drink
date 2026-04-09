@@ -51,13 +51,14 @@
     <Compile Include="Actions\Spill.cs" />
     <Compile Include="Actions\Whip.cs" />
     <Compile Include="Drink.cs" />
+    <Compile Include="DrinkManager.cs" />
     <Compile Include="Ingredients\CoffeeBean.cs" />
     <Compile Include="Ingredients\Ice.cs" />
-    <Compile Include="Ingredients\Ingredient.cs" />
+    <Compile Include="Ingredients\DrinkIngredients.cs" />
     <Compile Include="Ingredients\Milk.cs" />
     <Compile Include="Ingredients\Syrup.cs" />
     <Compile Include="Ingredients\Water.cs" />
-    <Compile Include="IManagerAble.cs" />
+    <Compile Include="IElement.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
